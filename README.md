@@ -25,6 +25,3 @@
 
 ## 🚀 Current Focus
 I'm learning Excel, Power BI, and Tally Prime while building finance and data analysis projects.
-
-## 📫 Connect with Me
-- LinkedIn: Add your LinkedIn profile here
